@@ -1,0 +1,13 @@
+{
+  "name": "Catalyst 33",
+  "short_name": "Catalyst 33",
+  "lang": "en-AU",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#06070A",
+  "theme_color": "#06070A",
+  "icons": [
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
